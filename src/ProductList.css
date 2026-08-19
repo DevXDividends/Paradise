@@ -1,0 +1,92 @@
+.product-list-page {
+  min-height: 100vh;
+  background: var(--sand);
+}
+
+.product-list-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem 4rem;
+}
+
+.page-title {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: var(--forest-dark);
+}
+
+.category-section {
+  margin-bottom: 2.75rem;
+}
+
+.category-title {
+  font-size: 1.4rem;
+  color: var(--forest);
+  border-bottom: 2px solid var(--sage);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.plant-card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(31, 61, 43, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.plant-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(31, 61, 43, 0.14);
+}
+
+.plant-thumb {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.85rem;
+  background: var(--sand-deep);
+}
+
+.plant-name {
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.plant-price {
+  font-weight: 600;
+  color: var(--forest);
+  margin: 0 0 1rem;
+}
+
+.add-to-cart-btn {
+  margin-top: auto;
+  background: var(--forest);
+  color: var(--sand);
+  border: none;
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+
+.add-to-cart-btn:hover:not(:disabled) {
+  background: var(--forest-dark);
+}
+
+.add-to-cart-btn:disabled {
+  background: var(--sage);
+  color: var(--sand);
+  cursor: not-allowed;
+  opacity: 0.85;
+}
